@@ -1,1 +1,1 @@
-Binary
+[Version 1.1](https://github.com/gregdeichler/macOS_Script_Signer/blob/master/ScriptSign1.1.zip)
